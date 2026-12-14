@@ -1,0 +1,6 @@
+{
+  "name": "KineMaster AI",
+  "description": "10 Questions. Unlimited Attempts. 100% Mastery. Interactive Grade 11 IEB Physical Sciences Kinematics Mastery Platform powered by Newton AI.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
